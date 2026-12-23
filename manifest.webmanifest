@@ -1,0 +1,17 @@
+{
+  "name": "Ruang Renungan",
+  "short_name": "Renungan",
+  "description": "Tinjauan umum, hermeneutika, homiletika, dan renungan atau khotbah dalam satu alur.",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#8a1733",
+  "theme_color": "#8a1733",
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
